@@ -1,5 +1,5 @@
 {
-  "version": "kamzi-v2+clips202612120240",
+  "version": "kamzi-v2+clips202612120247",
   "sampleRate": 24000,
   "voices": [],
   "lexicon": "",
@@ -10,32 +10,32 @@
       "ana": {
         "file": "clips/ana-v2.pack",
         "index": "clips/ana-v2.json",
-        "bytes": 87212544
+        "bytes": 87643968
       },
       "ari": {
         "file": "clips/ari-v2.pack",
         "index": "clips/ari-v2.json",
-        "bytes": 81981984
+        "bytes": 82373088
       },
       "carly": {
         "file": "clips/carly-v2.pack",
         "index": "clips/carly-v2.json",
-        "bytes": 90794976
+        "bytes": 91236000
       },
       "kai": {
         "file": "clips/kai-v2.pack",
         "index": "clips/kai-v2.json",
-        "bytes": 78123648
+        "bytes": 78479424
       },
       "noor": {
         "file": "clips/noor-v2.pack",
         "index": "clips/noor-v2.json",
-        "bytes": 82464192
+        "bytes": 82854240
       },
       "tom": {
         "file": "clips/tom-v2.pack",
         "index": "clips/tom-v2.json",
-        "bytes": 87797568
+        "bytes": 88209216
       }
     }
   }
